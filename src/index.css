@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Literata:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b0f;
+  --paper: #fbf7ef;
+  --panel: #f4ecdf;
+  --ink: #14141a;
+  --accent: #f6a300;
+  --muted: rgba(20, 20, 26, 0.55);
+
+  font-family: "Literata", ui-serif, Georgia, serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+.display-font {
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 20% 10%, rgba(246, 163, 0, 0.12), transparent 60%),
+    radial-gradient(800px 600px at 90% 20%, rgba(20, 20, 26, 0.18), transparent 60%),
+    var(--bg);
+}
+
+@media print {
+  :root {
+    --bg: #ffffff;
+    --paper: #ffffff;
+    --panel: #ffffff;
+    --ink: #000000;
+    --accent: #000000;
+    --muted: rgba(0, 0, 0, 0.6);
+  }
+
+  body {
+    background: #ffffff !important;
+  }
+
+  .print-area {
+    box-shadow: none !important;
+  }
+}
